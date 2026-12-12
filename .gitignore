@@ -1,0 +1,18 @@
+# Secrets — never commit real database credentials
+.env
+api/config.php
+api/config.local.php
+
+# Editor and OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Optional local notes
+*.log
+tmp/
+# Instructor PDF is not part of the deployed app
+Final Project.pdf
